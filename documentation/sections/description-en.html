@@ -26,7 +26,7 @@ To define these dimensions and measures, several reference vocabularies are reus
 <ol>
 <li>SDMX (<i>Statistical Data and Metadata eXchange</i>) vocabularies:</li>
 <ul>
-<li><a href="http://purl.org/linked-data/sdmx/2009/dimension">sdmx-dimension</a>: reused as a foundation for general statistical dimensions, particularly through specialization relationships such as <a href="#https://edint.es/def/dimension#refAdminRegion">edintdimension:refAdminRegion</a>, edintdimension:refPeriod, edintdimension:sex, and edintdimension:age.</li>
+<li><a href="http://purl.org/linked-data/sdmx/2009/dimension">sdmx-dimension</a>: reused as a foundation for general statistical dimensions, particularly through specialization relationships such as <a href="#https://edint.es/def/dimension#refAdminRegion">edintdimension:refAdminRegion</a>, <a href="#https://edint.es/def/dimension#refPeriod">edintdimension:refPeriod</a>, <a href="#https://edint.es/def/dimension#sex">edintdimension:sex</a>, and <a href="#https://edint.es/def/dimension#age">edintdimension:age</a>.</li>
 <li><a href="http://purl.org/linked-data/sdmx/2009/measure">sdmx-measure</a>: reused as a foundation for various cube measures, defined as subproperties of <code>sdmx-measure:obsValue</code>.</li>
 </ul>
 <li>Territorial and temporal vocabularies:</li>
@@ -56,7 +56,7 @@ The employment cube model is shown in Figure 2, which presents its constituent d
 </center>
 
 <span class="markdown">
-The structure of the employment cube is defined by the instance edintemp:DSD_EmploymentIndicators, which groups all the dimensions and measures of the model. In this case, the defined dimensions are: reference administrative region, sector, economic activity, reference period, sex, age, and contract type. As for measures, the model includes various counts and indicators related to employment, such as the number of active, employed, and unemployed individuals; registered contracts; job seekers; registered unemployment; Social Security affiliations; unemployment rate; employment rate; job positions; employment profiles; and the total number of people.
+The structure of the employment cube is defined by the instance <a href="#DSD_EmploymentIndicators">edintemp:DSD_EmploymentIndicators</a>, which groups all the dimensions and measures of the model. In this case, the defined dimensions are: reference administrative region, sector, economic activity, reference period, sex, age, and contract type. As for measures, the model includes various counts and indicators related to employment, such as the number of active, employed, and unemployed individuals; registered contracts; job seekers; registered unemployment; Social Security affiliations; unemployment rate; employment rate; job positions; employment profiles; and the total number of people.
 </span>
 
 <pre><textarea style="resize:none" readonly id="code" name="code" rows="25" cols="100">
@@ -107,7 +107,7 @@ The steps required to represent a specific observation are described below.
 </span>
 
 <span class="markdown">
-<b>1) Definition of the dataset and its relationship to the data structure:</b> There is a dataset instance, represented by <code>ex:dataset/DS_EmploymentIndicators</code>, which is linked to the structure <code>edintemp:DSD_EmploymentIndicators</code> via the <a href="http://purl.org/linked-data/cube#structure">qb:structure</a> property. 
+<b>1) Definition of the dataset and its relationship to the data structure:</b> There is a dataset instance, represented by <a href="#https://example.org/recurso/dataset/DS_EmploymentIndicators">ex:dataset/DS_EmploymentIndicators</a>, which is linked to the structure <a href="#DSD_EmploymentIndicators">edintemp:DSD_EmploymentIndicators</a> via the <a href="http://purl.org/linked-data/cube#structure">qb:structure</a> property. 
 </span>
 
 <pre><textarea style="resize:none" readonly id="code1" name="code1" rows="25" cols="100">
@@ -122,7 +122,7 @@ matchBrackets: true
 </script>
 
 <span class="markdown">
-<b>2) Identification of relevant dimensions and measures:</b> Although the structure <code>edintemp:DSD_EmploymentIndicators</code> contains all the dimensions and measures of the employment cube, this example uses only the dimensions <a href="#https://edint.es/def/dimension#refAdminRegion">edintdimension:refAdminRegion</a>, edintdimension:refPeriod, edintdimension:sex, and edintdimension:age, along with the measure edintmeasure:employedPopulationCount. 
+<b>2) Identification of relevant dimensions and measures:</b> Although the structure <code>edintemp:DSD_EmploymentIndicators</code> contains all the dimensions and measures of the employment cube, this example uses only the dimensions <a href="#https://edint.es/def/dimension#refAdminRegion">edintdimension:refAdminRegion</a>, <a href="#https://edint.es/def/dimension#refPeriod">edintdimension:refPeriod</a>, <a href="#https://edint.es/def/dimension#sex">edintdimension:sex</a>, and <a href="#https://edint.es/def/dimension#age">edintdimension:age</a>, along with the measure <a href="#https://edint.es/def/measure#employedPopulationCount">edintmeasure:employedPopulationCount</a>. 
 
 It is important to note that the dimension edintdimension:refPeriod has <code>time:Interval</code> as its range; therefore, the reference period must be represented by an explicit instance of a time interval. 
 </span>

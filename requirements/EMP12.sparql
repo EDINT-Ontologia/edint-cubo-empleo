@@ -9,7 +9,7 @@ PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 SELECT ?activity ?activityLabel (SUM(?value) AS ?unemployedPopulation)
 WHERE {
   ?obs a qb:Observation ;
-       qb:dataSet edintemp: ;
+       qb:dataSet edintemp:DS_EmploymentIndicators ;
        edintdimension:refAdminRegion ?region ;
        edintdimension:refPeriod ?period ;
        edintdimension:economicActivity ?activity ;
