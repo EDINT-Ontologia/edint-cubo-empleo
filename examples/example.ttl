@@ -3,7 +3,7 @@
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
-@prefix edintemp: <https://edint.es/def/cubo-empleo#> .
+@prefix edintemp: <https://example.org/recurso/dataset/DS_EmploymentIndicators> .
 @prefix edintdimension: <https://edint.es/def/dimension#> .
 @prefix edintmeasure: <https://edint.es/def/measure#> .
 @prefix edintcontracttype: <https://edint.es/kos/EmploymentContractType/> .
@@ -21,12 +21,12 @@
 #  Data Set y Data Structure Definition
 #######################################################################
 
-<https://edint.es/def/cubo-empleo#> a qb:DataSet ;
+<https://example.org/recurso/dataset/DS_EmploymentIndicators> a qb:DataSet ;
     dct:title "Cubo de indicadores de empleo"@es ,
               "Employment indicators data cube"@en ;
-    qb:structure edintemp:dsd .
+    qb:structure edintemp:DSD_EmploymentIndicators .
 
-edintemp:dsd a qb:DataStructureDefinition ;
+edintemp:DSD_EmploymentIndicators a qb:DataStructureDefinition ;
     qb:component
         [ qb:dimension edintdimension:refAdminRegion ; qb:order 1 ] ,
         [ qb:dimension edintdimension:sector ; qb:order 2 ] ,
@@ -66,8 +66,8 @@ edintemp:dsd a qb:DataStructureDefinition ;
 # -------------------------------------------------------------------
 
 edintemp:obs_aragon-Q12024 a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     # --- dimensiones ---
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/98076> ;
@@ -94,8 +94,8 @@ edintemp:obs_aragon-Q12024 a qb:Observation ;
 
 # Aragon - Q1 2024 (mujeres, para EMP08/EMP14 por sexo)
 edintemp:obs_aragon-Q12024-mujeres a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/98076> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -120,8 +120,8 @@ edintemp:obs_aragon-Q12024-mujeres a qb:Observation ;
 
 # Aragon - Q1 2024 (jovenes 15-24, para EMP09 por edad)
 edintemp:obs_aragon-Q12024-jovenes a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/98076> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -146,8 +146,8 @@ edintemp:obs_aragon-Q12024-jovenes a qb:Observation ;
 
 # Aragon - Q1 2024 (temporario, para EMP10 por tipo de contrato)
 edintemp:obs_aragon-Q12024-temporal a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/98076> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -172,8 +172,8 @@ edintemp:obs_aragon-Q12024-temporal a qb:Observation ;
 
 # Aragon - Q2 2024
 edintemp:obs_aragon-Q22024 a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/98076> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -201,8 +201,8 @@ edintemp:obs_aragon-Q22024 a qb:Observation ;
 # -------------------------------------------------------------------
 
 edintemp:obs_zaragoza-Q12024 a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/50001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -227,8 +227,8 @@ edintemp:obs_zaragoza-Q12024 a qb:Observation ;
 
 # Zaragoza - Q1 2024 (contratos temporales, para EMP10)
 edintemp:obs_zaragoza-Q12024-temporal a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/50001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -253,8 +253,8 @@ edintemp:obs_zaragoza-Q12024-temporal a qb:Observation ;
 
 # Zaragoza - Q1 2024 (con CNAE diferente, para EMP11/EMP12 por actividad)
 edintemp:obs_zaragoza-Q12024-cnae-b a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/50001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -279,8 +279,8 @@ edintemp:obs_zaragoza-Q12024-cnae-b a qb:Observation ;
 
 # Zaragoza - Q2 2024
 edintemp:obs_zaragoza-Q22024 a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/50001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -308,8 +308,8 @@ edintemp:obs_zaragoza-Q22024 a qb:Observation ;
 # -------------------------------------------------------------------
 
 edintemp:obs_huesca-Q12024 a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/22001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -334,8 +334,8 @@ edintemp:obs_huesca-Q12024 a qb:Observation ;
 
 # Huesca - Q1 2024 (contratos formativos, para EMP10/EMP14)
 edintemp:obs_huesca-Q12024-formativo a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/22001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;
@@ -360,8 +360,8 @@ edintemp:obs_huesca-Q12024-formativo a qb:Observation ;
 
 # Huesca - Q1 2024 (paro jovenes, para EMP09)
 edintemp:obs_huesca-Q12024-paradujoven a qb:Observation ;
-    qb:dataSet <https://edint.es/def/cubo-empleo#> ;
-    qb:structure         edintemp:dsd ;
+    qb:dataSet <https://example.org/recurso/dataset/DS_EmploymentIndicators> ;
+    qb:structure         edintemp:DSD_EmploymentIndicators ;
 
     edintdimension:refAdminRegion <http://id.ine.es/inegm/zona/22001> ;
     edintdimension:sector       <http://datos.gob.es/kos/sector-publico/sector/empleo> ;

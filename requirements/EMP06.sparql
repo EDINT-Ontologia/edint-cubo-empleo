@@ -8,7 +8,7 @@ PREFIX edintmeasure: <https://edint.es/def/measure#>
 SELECT ?obs ?value
 WHERE {
   ?obs a qb:Observation ;
-       qb:dataSet edintemp: ;
+       qb:dataSet edintemp:DS_EmploymentIndicators ;
        edintdimension:refAdminRegion ?region ;
        edintdimension:refPeriod ?period ;
        edintmeasure:registeredContractsCount ?value .

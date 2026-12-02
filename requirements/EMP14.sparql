@@ -10,7 +10,7 @@ PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
 SELECT ?sex ?sexLabel ?contractType ?contractTypeLabel (SUM(?value) AS ?registeredContracts)
 WHERE {
   ?obs a qb:Observation ;
-       qb:dataSet edintemp: ;
+       qb:dataSet edintemp:DS_EmploymentIndicators ;
        edintdimension:refAdminRegion ?region ;
        edintdimension:refPeriod ?period ;
        edintdimension:sex ?sex ;
