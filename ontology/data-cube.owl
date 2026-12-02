@@ -38,13 +38,13 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-20</dcterms:created>
         <dcterms:creator>
             <rdf:Description>
-                <foaf:name>Maria del Socorro Bernardos</foaf:name>
+                <foaf:name>Daniel Doña</foaf:name>
                 <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
             </rdf:Description>
         </dcterms:creator>
         <dcterms:creator>
             <rdf:Description>
-                <foaf:name>Edna Ruckhaus</foaf:name>
+                <foaf:name>Lucía Sánchez</foaf:name>
                 <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
             </rdf:Description>
         </dcterms:creator>
@@ -56,13 +56,13 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         </dcterms:creator>
         <dcterms:creator>
             <rdf:Description>
-                <foaf:name>Daniel Doña</foaf:name>
+                <foaf:name>Maria del Socorro Bernardos</foaf:name>
                 <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
             </rdf:Description>
         </dcterms:creator>
         <dcterms:creator>
             <rdf:Description>
-                <foaf:name>Lucía Sánchez</foaf:name>
+                <foaf:name>Edna Ruckhaus</foaf:name>
                 <schema:affiliation rdf:resource="https://oeg.fi.upm.es/"/>
             </rdf:Description>
         </dcterms:creator>
@@ -95,27 +95,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <widoco:turtleSerialization>ontology.ttl</widoco:turtleSerialization>
         <widoco:vocabularyLabel>
             <rdf:Description>
-                <rdfs:label xml:lang="es">Dimensiones EDINT</rdfs:label>
-                <rdfs:label xml:lang="en">EDINT Dimensions</rdfs:label>
-                <widoco:vocabularyIRI rdf:resource="https://edint.es/def/dimension"/>
-            </rdf:Description>
-        </widoco:vocabularyLabel>
-        <widoco:vocabularyLabel>
-            <rdf:Description>
-                <rdfs:label xml:lang="en">EDINT Measures</rdfs:label>
-                <rdfs:label xml:lang="es">Medidas EDINT</rdfs:label>
-                <widoco:vocabularyIRI rdf:resource="https://edint.es/def/measure"/>
-            </rdf:Description>
-        </widoco:vocabularyLabel>
-        <widoco:vocabularyLabel>
-            <rdf:Description>
-                <rdfs:label xml:lang="en">W3C Data Cube</rdfs:label>
-                <rdfs:label xml:lang="es">W3C Data Cube</rdfs:label>
-                <widoco:vocabularyIRI rdf:resource="http://purl.org/linked-data/cube"/>
-            </rdf:Description>
-        </widoco:vocabularyLabel>
-        <widoco:vocabularyLabel>
-            <rdf:Description>
                 <rdfs:label xml:lang="es">Territorio (esadm)</rdfs:label>
                 <rdfs:label xml:lang="en">Territory (esadm)</rdfs:label>
                 <widoco:vocabularyIRI rdf:resource="http://vocab.linkeddata.es/datosabiertos/def/sector-publico/territorio"/>
@@ -133,6 +112,27 @@ Additionally, several vocabularies and code lists are reused to describe the dif
                 <rdfs:label xml:lang="en">INE Vocabulary</rdfs:label>
                 <rdfs:label xml:lang="es">Vocabulario INE</rdfs:label>
                 <widoco:vocabularyIRI rdf:resource="https://lod.ine.es/def/vocabulary"/>
+            </rdf:Description>
+        </widoco:vocabularyLabel>
+        <widoco:vocabularyLabel>
+            <rdf:Description>
+                <rdfs:label xml:lang="es">Dimensiones EDINT</rdfs:label>
+                <rdfs:label xml:lang="en">EDINT Dimensions</rdfs:label>
+                <widoco:vocabularyIRI rdf:resource="https://edint.es/def/dimension"/>
+            </rdf:Description>
+        </widoco:vocabularyLabel>
+        <widoco:vocabularyLabel>
+            <rdf:Description>
+                <rdfs:label xml:lang="en">EDINT Measures</rdfs:label>
+                <rdfs:label xml:lang="es">Medidas EDINT</rdfs:label>
+                <widoco:vocabularyIRI rdf:resource="https://edint.es/def/measure"/>
+            </rdf:Description>
+        </widoco:vocabularyLabel>
+        <widoco:vocabularyLabel>
+            <rdf:Description>
+                <rdfs:label xml:lang="en">W3C Data Cube</rdfs:label>
+                <rdfs:label xml:lang="es">W3C Data Cube</rdfs:label>
+                <widoco:vocabularyIRI rdf:resource="http://purl.org/linked-data/cube"/>
             </rdf:Description>
         </widoco:vocabularyLabel>
     </owl:Ontology>
@@ -311,12 +311,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     
 
 
-    <!-- http://purl.org/linked-data/sdmx/2009/measure#obsValue -->
-
-    <owl:ObjectProperty rdf:about="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    
-
-
     <!-- http://www.w3.org/2004/02/skos/core#inScheme -->
 
     <owl:ObjectProperty rdf:about="http://www.w3.org/2004/02/skos/core#inScheme"/>
@@ -404,115 +398,6 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
     <owl:ObjectProperty rdf:about="https://edint.es/def/dimension#sex">
         <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/dimension#sex"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#activePopulationCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#activePopulationCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#employedPopulationCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#employedPopulationCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#jobProfiles -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#jobProfiles">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-        <rdfs:domain rdf:resource="http://purl.org/linked-data/cube#Observation"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#jobSeekersCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#jobSeekersCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#registeredContractsCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#registeredContractsCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#registeredUnemploymentCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#registeredUnemploymentCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#socialSecurityAffiliatesCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#socialSecurityAffiliatesCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://edint.es/def/measure#unemployedPopulationCount -->
-
-    <owl:ObjectProperty rdf:about="https://edint.es/def/measure#unemployedPopulationCount">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://lod.ine.es/def/vocabulary/employmentRate -->
-
-    <owl:ObjectProperty rdf:about="https://lod.ine.es/def/vocabulary/employmentRate">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-        <rdfs:domain rdf:resource="http://purl.org/linked-data/cube#Observation"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://lod.ine.es/def/vocabulary/jobs -->
-
-    <owl:ObjectProperty rdf:about="https://lod.ine.es/def/vocabulary/jobs">
-        <rdfs:domain rdf:resource="http://purl.org/linked-data/cube#Observation"/>
-        <rdfs:range rdf:resource="http://www.w3.org/2000/01/rdf-schema#Resource"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://lod.ine.es/def/vocabulary/numberOfIndividuals -->
-
-    <owl:ObjectProperty rdf:about="https://lod.ine.es/def/vocabulary/numberOfIndividuals">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://lod.ine.es/def/vocabulary/numberOfPeople -->
-
-    <owl:ObjectProperty rdf:about="https://lod.ine.es/def/vocabulary/numberOfPeople">
-        <rdfs:subPropertyOf rdf:resource="https://lod.ine.es/def/vocabulary/numberOfIndividuals"/>
-        <rdfs:domain rdf:resource="http://purl.org/linked-data/cube#Observation"/>
-    </owl:ObjectProperty>
-    
-
-
-    <!-- https://lod.ine.es/def/vocabulary/unemploymentRate -->
-
-    <owl:ObjectProperty rdf:about="https://lod.ine.es/def/vocabulary/unemploymentRate">
-        <rdfs:subPropertyOf rdf:resource="http://purl.org/linked-data/sdmx/2009/measure#obsValue"/>
-        <rdfs:domain rdf:resource="http://purl.org/linked-data/cube#Observation"/>
     </owl:ObjectProperty>
     
 
@@ -739,80 +624,80 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <qb:component rdf:nodeID="genid43"/>
     </owl:NamedIndividual>
     <rdf:Description rdf:nodeID="genid25">
-        <qb:measure rdf:resource="https://edint.es/def/measure#activePopulationCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid26">
-        <qb:measure rdf:resource="https://edint.es/def/measure#jobProfiles"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid27">
-        <qb:dimension rdf:resource="https://edint.es/def/dimension#sex"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid28">
-        <qb:measure rdf:resource="https://edint.es/def/measure#employedPopulationCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid29">
-        <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/numberOfPeople"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid30">
-        <qb:dimension rdf:resource="https://edint.es/def/dimension#sector"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid31">
-        <qb:dimension rdf:resource="https://edint.es/def/dimension#economicActivity"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid32">
-        <qb:dimension rdf:resource="https://edint.es/def/dimension#refPeriod"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid33">
-        <qb:dimension rdf:resource="https://edint.es/def/dimension#contractType"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid34">
-        <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/unemploymentRate"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid35">
-        <qb:measure rdf:resource="https://edint.es/def/measure#jobSeekersCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid36">
-        <qb:measure rdf:resource="https://edint.es/def/measure#registeredUnemploymentCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid37">
-        <qb:measure rdf:resource="https://edint.es/def/measure#socialSecurityAffiliatesCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid38">
         <qb:dimension rdf:resource="https://edint.es/def/dimension#age"/>
         <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">6</qb:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid39">
+    <rdf:Description rdf:nodeID="genid26">
         <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/employmentRate"/>
         <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">16</qb:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid40">
+    <rdf:Description rdf:nodeID="genid27">
+        <qb:measure rdf:resource="https://edint.es/def/measure#registeredUnemploymentCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">13</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid28">
+        <qb:measure rdf:resource="https://edint.es/def/measure#socialSecurityAffiliatesCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">14</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid29">
+        <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/unemploymentRate"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">15</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid30">
+        <qb:measure rdf:resource="https://edint.es/def/measure#jobSeekersCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">12</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid31">
+        <qb:dimension rdf:resource="https://edint.es/def/dimension#refPeriod"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">4</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid32">
+        <qb:dimension rdf:resource="https://edint.es/def/dimension#contractType"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">7</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid33">
+        <qb:dimension rdf:resource="https://edint.es/def/dimension#sector"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">2</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid34">
+        <qb:dimension rdf:resource="https://edint.es/def/dimension#economicActivity"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">3</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid35">
         <qb:dimension rdf:resource="https://edint.es/def/dimension#refAdminRegion"/>
         <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">1</qb:order>
     </rdf:Description>
+    <rdf:Description rdf:nodeID="genid36">
+        <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/numberOfPeople"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">19</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid37">
+        <qb:dimension rdf:resource="https://edint.es/def/dimension#sex"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">5</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid38">
+        <qb:measure rdf:resource="https://edint.es/def/measure#employedPopulationCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">9</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid39">
+        <qb:measure rdf:resource="https://edint.es/def/measure#activePopulationCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">8</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid40">
+        <qb:measure rdf:resource="https://edint.es/def/measure#jobProfiles"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">18</qb:order>
+    </rdf:Description>
     <rdf:Description rdf:nodeID="genid41">
+        <qb:measure rdf:resource="https://edint.es/def/measure#unemployedPopulationCount"/>
+        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</qb:order>
+    </rdf:Description>
+    <rdf:Description rdf:nodeID="genid42">
         <qb:measure rdf:resource="https://edint.es/def/measure#registeredContractsCount"/>
         <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">11</qb:order>
     </rdf:Description>
-    <rdf:Description rdf:nodeID="genid42">
+    <rdf:Description rdf:nodeID="genid43">
         <qb:measure rdf:resource="https://lod.ine.es/def/vocabulary/jobs"/>
         <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">17</qb:order>
-    </rdf:Description>
-    <rdf:Description rdf:nodeID="genid43">
-        <qb:measure rdf:resource="https://edint.es/def/measure#unemployedPopulationCount"/>
-        <qb:order rdf:datatype="http://www.w3.org/2001/XMLSchema#integer">10</qb:order>
     </rdf:Description>
     
 
@@ -973,6 +858,10 @@ Additionally, several vocabularies and code lists are reused to describe the dif
 
     <owl:NamedIndividual rdf:about="https://lod.ine.es/def/vocabulary/jobs">
         <rdf:type rdf:resource="http://purl.org/linked-data/cube#MeasureProperty"/>
+        <rdfs:comment xml:lang="en">Jobs generated in specific economic sectors, according to the NACE classification.</rdfs:comment>
+        <rdfs:comment xml:lang="es">Puestos de trabajo generados en sectores económicos específicos, según la clasificación CNAE.</rdfs:comment>
+        <rdfs:label xml:lang="en">Jobs</rdfs:label>
+        <rdfs:label xml:lang="es">Puestos de trabajo</rdfs:label>
     </owl:NamedIndividual>
     
 
@@ -1093,15 +982,10 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     </rdf:Description>
     <rdf:Description rdf:about="https://lod.ine.es/def/vocabulary/employmentRate">
         <rdfs:comment xml:lang="es">La tasa representa la proporción entre las personas empleadas y la población en edad de trabajar, ajustada tanto por calendario como estacionalmente.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The rate represents the proportion of employed persons relative to the working-age population, adjusted for both calendar and seasonal factors.</rdfs:comment>
         <rdfs:label xml:lang="en">Employment rate</rdfs:label>
         <rdfs:label xml:lang="es">Tasa de empleo de la población</rdfs:label>
         <ine:inMeasureSet rdf:resource="https://lod.ine.es/def/vocabulary/rate"/>
-    </rdf:Description>
-    <rdf:Description rdf:about="https://lod.ine.es/def/vocabulary/jobs">
-        <rdfs:comment xml:lang="en">Jobs generated in specific economic sectors, according to the NACE classification.</rdfs:comment>
-        <rdfs:comment xml:lang="es">Puestos de trabajo generados en sectores económicos específicos, según la clasificación CNAE.</rdfs:comment>
-        <rdfs:label xml:lang="en">Jobs</rdfs:label>
-        <rdfs:label xml:lang="es">Puestos de trabajo</rdfs:label>
     </rdf:Description>
     <rdf:Description rdf:about="https://lod.ine.es/def/vocabulary/numberOfPeople">
         <rdfs:comment xml:lang="es">Cada uno de los elementos que forman parte de la población de personas.</rdfs:comment>
@@ -1111,6 +995,7 @@ Additionally, several vocabularies and code lists are reused to describe the dif
     </rdf:Description>
     <rdf:Description rdf:about="https://lod.ine.es/def/vocabulary/unemploymentRate">
         <rdfs:comment xml:lang="es">La tasa de desempleo es la proporción de la población activa que no tiene trabajo. Las personas desempleadas son aquellas en edad de trabajar que no tienen empleo, están disponibles para trabajar y, en las últimas cuatro semanas, han realizado acciones específicas para encontrar trabajo.</rdfs:comment>
+        <rdfs:comment xml:lang="en">The unemployment rate is the proportion of the labor force that does not have a job. Unemployed individuals are those of working age who do not have a job, are available to work, and have taken specific steps to find employment within the last four weeks.</rdfs:comment>
         <rdfs:label xml:lang="es">Tasa de paro</rdfs:label>
         <rdfs:label xml:lang="en">Unemployment rate</rdfs:label>
         <ine:inMeasureSet rdf:resource="https://lod.ine.es/def/vocabulary/rate"/>
