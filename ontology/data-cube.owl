@@ -25,7 +25,7 @@
      xmlns:edintdimension="https://edint.es/def/dimension#"
      xmlns:sdmx-dimension="http://purl.org/linked-data/sdmx/2009/dimension#">
     <owl:Ontology rdf:about="https://edint.es/def/cubo-empleo">
-        <owl:versionIRI rdf:resource="https://edint.es/def/cubo-empleo/0.2.1"/>
+        <owl:versionIRI rdf:resource="https://edint.es/def/cubo-empleo/0.2.2"/>
         <owl:imports rdf:resource="http://purl.org/linked-data/cube"/>
         <dcterms:abstract xml:lang="es">El propósito de este vocabulario es proporcionar la definición de la estructura del cubo de datos de empleo. Para ello, se reutiliza el vocabulario W3C Data Cube y se han generado las instancias necesarias para definir su estructura, indicando las dimensiones y medidas que se emplean en este cubo.
 
@@ -33,8 +33,8 @@ Adicionalmente, se reutilizan varios vocabularios y listas de códigos que permi
         <dcterms:abstract xml:lang="en">The purpose of this vocabulary is to provide the definition of the structure of the employment data cube. To this end, the W3C Data Cube vocabulary is reused, and the necessary instances have been created to define such structure, indicating the dimensions and measures used in this cube.
 
 Additionally, several vocabularies and code lists are reused to describe the different breakdowns of employment information, such as territory, reference period, sex, age, or economic activity.</dcterms:abstract>
-        <dcterms:bibliographicCitation xml:lang="es">Cubo de Datos EDINT de Indicadores de Empleo. EDINT. Revisión: v0.2.1.</dcterms:bibliographicCitation>
-        <dcterms:bibliographicCitation xml:lang="en">EDINT Employment Indicators Data Cube. EDINT. Revision: v0.2.1.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="es">Cubo de Datos EDINT de Indicadores de Empleo. EDINT. Revisión: v0.2.2.</dcterms:bibliographicCitation>
+        <dcterms:bibliographicCitation xml:lang="en">EDINT Employment Indicators Data Cube. EDINT. Revision: v0.2.2.</dcterms:bibliographicCitation>
         <dcterms:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-04-20</dcterms:created>
         <dcterms:creator>
             <rdf:Description>
@@ -68,9 +68,9 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         </dcterms:creator>
         <dcterms:description xml:lang="es">El propósito de este vocabulario es proporcionar la definición de la estructura del cubo de datos de empleo. Para ello, se reutiliza el vocabulario W3C Data Cube y se han generado las instancias necesarias para definir su estructura, indicando las dimensiones y medidas que se emplean en este cubo.  Adicionalmente, se reutilizan varios vocabularios y listas de códigos que permiten describir los distintos desgloses de la información de empleo, como el territorio, el periodo de referencia, el sexo, la edad o la actividad económica.</dcterms:description>
         <dcterms:description xml:lang="en">The purpose of this vocabulary is to provide the definition of the structure of the employment data cube. To this end, the W3C Data Cube vocabulary is reused, and the necessary instances have been created to define such structure, indicating the dimensions and measures used in this cube.  Additionally, several vocabularies and code lists are reused to describe the different breakdowns of employment information, such as territory, reference period, sex, age, or economic activity.</dcterms:description>
-        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</dcterms:issued>
+        <dcterms:issued rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:issued>
         <dcterms:license rdf:resource="https://creativecommons.org/licenses/by-sa/4.0/"/>
-        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-09-17</dcterms:modified>
+        <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-03</dcterms:modified>
         <dcterms:publisher>
             <rdf:Description>
                 <foaf:homepage rdf:resource="https://www.femp.es/"/>
@@ -84,8 +84,8 @@ Additionally, several vocabularies and code lists are reused to describe the dif
         <vann:preferredNamespaceUri>https://edint.es/def/cubo-empleo#</vann:preferredNamespaceUri>
         <rdfs:label xml:lang="es">Cubo de Datos de Empleo</rdfs:label>
         <rdfs:label xml:lang="en">Employment Data Cube</rdfs:label>
-        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-cubo-empleo/releases/tag/v0.2.0"/>
-        <owl:versionInfo>0.2.1</owl:versionInfo>
+        <owl:priorVersion rdf:resource="https://github.com/EDINT-Ontologia/edint-cubo-empleo/releases/tag/v0.2.1"/>
+        <owl:versionInfo>0.2.2</owl:versionInfo>
         <schema:codeRepository rdf:resource="https://github.com/EDINT-Ontologia/edint-cubo-empleo"/>
         <schema:creativeWorkStatus xml:lang="en">Ontology Specification</schema:creativeWorkStatus>
         <schema:funding>Espacio de Datos para las Infraestructuras Urbanas Inteligentes (EDINT)</schema:funding>
